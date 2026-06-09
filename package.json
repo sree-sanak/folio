@@ -12,11 +12,11 @@
   },
   "dependencies": {
     "@ai-sdk/openai-compatible": "^2.0.38",
-    "@dynamic-labs-wallet/core": "^0.0.322",
-    "@dynamic-labs-wallet/node-evm": "^0.0.322",
-    "@dynamic-labs/ethereum": "^4.75.0",
+    "@dynamic-labs-wallet/core": "^1.0.25",
+    "@dynamic-labs-wallet/node-evm": "^1.0.25",
+    "@dynamic-labs/ethereum": "^4.88.2",
     "@dynamic-labs/sdk-api": "^0.0.924",
-    "@dynamic-labs/sdk-react-core": "^4.75.0",
+    "@dynamic-labs/sdk-react-core": "^4.88.2",
     "@hashgraph/sdk": "^2.81.0",
     "@supabase/supabase-js": "^2.101.1",
     "ai": "^6.0.146",
@@ -31,7 +31,7 @@
     "yahoo-finance2": "^3.14.0"
   },
   "overrides": {
-    "axios": "^1.14.0",
+    "axios": "^1.17.0",
     "@metamask/sdk": "0.33.1",
     "@metamask/sdk-communication-layer": "0.33.1"
   },
